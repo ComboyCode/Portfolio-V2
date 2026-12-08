@@ -1,0 +1,137 @@
+/* -------------------------------------------------------------------------- */
+/* Project status section                                                     */
+/* -------------------------------------------------------------------------- */
+
+.progress {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  min-height: 390px;
+  padding-top: 78px;
+  padding-bottom: 78px;
+  overflow: hidden;
+  background: #e9e8e1;
+}
+
+.progress-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+}
+
+.progress .eyebrow {
+  margin-bottom: 18px;
+}
+
+.progress h2 {
+  max-width: 620px;
+  margin: 0;
+  font-size: clamp(38px, 5vw, 66px);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.07em;
+}
+
+.progress h2 span {
+  color: #849e43;
+}
+
+.progress-description {
+  max-width: 450px;
+  margin: 20px 0 24px;
+  color: #6f7068;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.progress-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.progress-copy-email {
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid #a6a69e;
+  background: transparent;
+  color: var(--ink);
+  font: 700 11px var(--sans);
+  cursor: pointer;
+}
+
+.progress-copy-email:hover {
+  opacity: 0.65;
+}
+
+.progress-copy-email:focus-visible,
+.progress a:focus-visible {
+  outline: 2px solid #849e43;
+  outline-offset: 4px;
+}
+
+.progress-email {
+  margin: 18px 0 0;
+  color: #777872;
+  font: 10px var(--mono);
+}
+
+.progress-feedback {
+  min-height: 1em;
+  margin: 7px 0 0;
+  color: #52642e;
+  font-size: 11px;
+}
+
+.progress-art {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 auto;
+  color: rgba(30, 31, 27, 0.08);
+  font-size: clamp(56px, 9vw, 120px);
+  font-weight: 800;
+  line-height: 0.82;
+  letter-spacing: -0.1em;
+}
+
+.progress-art i {
+  position: absolute;
+  top: -50px;
+  right: -5px;
+  color: #849e43;
+  font: normal 40px var(--sans);
+}
+
+@media (max-width: 620px) {
+  .progress {
+    display: block;
+    min-height: 0;
+    padding-top: 68px;
+    padding-bottom: 68px;
+  }
+
+  .progress h2 {
+    font-size: 39px;
+  }
+
+  .progress-description {
+    font-size: 12px;
+  }
+
+  .progress-art {
+    position: absolute;
+    right: 24px;
+    bottom: 20px;
+    opacity: 0.55;
+    font-size: 44px;
+  }
+
+  .progress-art i {
+    top: -28px;
+    font-size: 24px;
+  }
+}

@@ -10,6 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="progress.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -65,9 +67,26 @@
       <p class="work-footnote"><span>✳</span> New projects are on the way. Check back soon.</p>
     </section>
 
+    <section class="progress section-pad" id="progress" aria-labelledby="progress-title">
+      <div class="progress-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> CURRENT STATUS</p>
+        <h2 id="progress-title">This project is <span>in progress.</span></h2>
+        <p class="progress-description">I’m actively improving this portfolio and adding new work. Thanks for being here while it grows.</p>
+        <div class="progress-actions">
+          <a class="button button-dark" href="mailto:sayedeshaq.developer@gmail.com?subject=Support%20your%20work">Support the developer <span aria-hidden="true">↗</span></a>
+          <button class="progress-copy-email" type="button" data-copy-email>Copy email</button>
+        </div>
+        <p class="progress-email" id="progress-email">sayedeshaq.developer@gmail.com</p>
+        <p class="progress-feedback" data-copy-feedback aria-live="polite"></p>
+      </div>
+      <div class="progress-art" aria-hidden="true"><span>IN</span><span>PROGRESS</span><i>✳</i></div>
+    </section>
+
     <section class="about section-pad" id="about" aria-labelledby="about-title">
       <div class="about-mark" aria-hidden="true">EH<span>.</span></div>
-      <div class="about-copy"><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Good software starts with <span>curiosity.</span></h2>
+      <div class="about-copy">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2 id="about-title">Good software starts with <span>curiosity.</span></h2>
         <p class="about-description">I’m Eshaq, a junior front end developer who is already in learning and improving his skills to level-up to top best web-application engeener who create a system that dose solve the whole of people issues.</p>
         <a class="text-link" href="#contact">Let’s make something useful <span aria-hidden="true">↗</span></a>
       </div>
@@ -85,7 +104,7 @@
     <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
       <p class="eyebrow">HAVE SOMETHING IN MIND?</p><h2 id="contact-title">Let’s build<br><span>what’s next.</span></h2>
       <p class="contact-copy">I’m always interested in good ideas and thoughtful collaborations.</p>
-      <a class="button button-light" href="mailto:?subject=Let%E2%80%99s%20work%20together">Start a conversation <span aria-hidden="true">↗</span></a>
+      <a class="button button-light" href="mailto:sayedeshaq.developer@gmail.com?subject=Let%E2%80%99s%20work%20together">Start a conversation <span aria-hidden="true">↗</span></a>
       <span class="contact-decoration" aria-hidden="true">EH</span>
     </section>
   </main>
